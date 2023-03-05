@@ -1,0 +1,2 @@
+# **PROYECTO CARRITO DEMENTE**
+Este proyecto consiste en la creación de un juego de laberinto utilizando el lenguaje de programación C++. Aunque el código fuente no fue implementado utilizando un enfoque orientado a objetos, el juego está completamente funcional y disponible para su uso. El proyecto fue desarrollado durante el primer semestre del programa académico de Ingeniería en Sistemas Computacionales (ISC). Los usuarios interesados pueden descargar y disfrutar del juego
